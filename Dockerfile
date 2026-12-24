@@ -18,7 +18,6 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
         pdo \
         pdo_mysql \
         pdo_sqlite \
-        sqlite3 \
         mbstring \
         bcmath \
         intl \
