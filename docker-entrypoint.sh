@@ -50,4 +50,4 @@ php artisan view:cache || true
 
 PORT="${PORT:-8080}"
 echo "Starting Nirmana Creative Academy LMS on 0.0.0.0:${PORT}..."
-exec php artisan serve --host=0.0.0.0 --port="${PORT}"
+exec php artisan serve --no-reload --host=0.0.0.0 --port="${PORT}"
